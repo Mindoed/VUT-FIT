@@ -65,3 +65,6 @@
 [submodule "5-ISA"]
 	path = 5-ISA
 	url = git@github.com:Mindoed/ISA.git
+[submodule "5-IMS"]
+	path = 5-IMS
+	url = git@github.com:Mindoed/IMS.git
